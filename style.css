@@ -1,0 +1,90 @@
+body{
+    background-color:burlywood;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.rose{
+    color: brown;
+    text-align: center;
+    font-style: italic;
+    margin-top: 10px;
+}
+em{
+    color: black;
+    text-align: center;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: blue;
+    border-radius: 8px;
+}
+nav li{
+    margin: 15px 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+nav a{
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+article a{
+    flex: 3;
+    padding: 20px;
+    color: blue;
+    border-radius: 8px;
+    box-shadow: rgb(245, 245, 247);
+    gap: 10px;
+    
+
+
+}
+footer{
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+.sacs{
+    text-align: center;
+    font-size:xx-large ;
+    font-weight: 800;
+     
+     
+}
+img {
+    padding: 1px;
+    margin: 10%;
+    border-radius: 80px;
+}
+.t{
+margin: 0%;
+padding: 1px;
+height: 1000px;
+}
+.rr{
+
+    text-align: center;
+    background-color: black;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-evenly;
+    border: dotted;
+    
+}
+nav .rr:hover{
+    color: blue;
+}
+.rr a:hover{
+    color: blue ;
+}
+a::after{
+    background-color: salmon;
+}
